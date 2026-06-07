@@ -1,0 +1,37 @@
+# ── Environment files ──────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── OS files ───────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ───────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Backend (Python / Django) ──────────────────────
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+backend/db.sqlite3
+backend/*.log
+
+# ── Frontend (Node) ────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Samples ────────────────────────────────────────
+# Keep sample PDF but exclude any real statements added later
+samples/*.pdf
+!samples/sample_statement_data.pdf
